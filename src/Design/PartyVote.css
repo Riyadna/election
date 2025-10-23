@@ -1,0 +1,18 @@
+.election-btn {
+    padding: 8px 30px;
+    border: 1px solid white;
+    border-radius: px;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 2;
+    margin-bottom: 20px;  
+}
+
+.election-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+}

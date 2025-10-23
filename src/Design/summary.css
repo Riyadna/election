@@ -1,0 +1,143 @@
+/* Page Layout */
+.summary-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.summary-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.summary-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+  margin-top: 10px;
+}
+
+.country-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #667eea;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Card */
+.summary-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 950px;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+/* Table */
+.final-seat-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.final-seat-table th {
+  background-color: #667eea;
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  text-align: center;
+}
+
+.final-seat-table td {
+  padding: 10px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.final-seat-table tr:hover {
+  background-color: rgba(102, 126, 234, 0.08);
+}
+
+/* District Column */
+.district-name {
+  font-weight: 600;
+  text-align: left;
+  padding-left: 15px;
+  color: #333;
+}
+
+/* Messages */
+.loading,
+.no-data {
+  text-align: center;
+  font-size: 16px;
+  margin: 20px 0;
+  color: #555;
+}
+
+/* Button Row */
+.button-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.back-btn {
+  padding: 10px 25px;
+  background-color: #667eea;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #5a67d8;
+  transform: translateY(-2px);
+}
+
+/* Table wrapper with scroll */
+.table-scroll {
+  max-height: 400px; /* adjust as needed */
+  overflow-y: auto;
+  margin-top: 15px;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Optional: scrollbar styling */
+.table-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.table-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(102, 126, 234, 0.3);
+  border-radius: 4px;
+}
+.table-scroll::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Keep table width 100% */
+.table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+}

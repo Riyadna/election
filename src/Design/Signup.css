@@ -1,0 +1,120 @@
+/* Custom radio */
+input[type="radio"] {
+    -webkit-appearance: none;
+    /* Safari/Chrome */
+    -moz-appearance: none;
+    /* Firefox */
+    appearance: none;
+    /* Standard */
+    width: 18px;
+    height: 18px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* Checked state */
+input[type="radio"]:checked {
+    border-color: #007bff;
+    background-color: #007bff;
+}
+
+/* Inner dot */
+input[type="radio"]:checked::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Page container */
+.signup-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #778899;
+    margin: 0;
+}
+
+/* Signup box */
+.signup-box {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 0px 70px 60px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    text-align: center;
+}
+
+/* Title */
+.signup-title {
+    margin-bottom: 20px;
+    color: #778899;
+}
+
+/* Input group */
+.input-group {
+    margin-bottom: 10px;
+}
+
+.gender-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #778899;
+    text-align: left;
+}
+
+/* Gender section */
+.gender-options {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    color: rgba(239, 235, 235, 0.5),
+}
+
+/* Button */
+.signup-btn {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background-color: #778899;
+    border: none;
+}
+
+.signup-btn:hover {
+    background-color: #6b7a8d;
+}
+
+/* Link to login */
+.login-link {
+    margin-top: 10px;
+}
+
+.login-link span {
+    color: #2f4f4f;
+}
+
+.login-link a {
+    color: #778899;
+    text-decoration: none;
+    font-weight: bold;
+}

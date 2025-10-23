@@ -1,0 +1,122 @@
+/* Full page container */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #778899;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Box styling */
+.login-box {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 60px 70px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  text-align: center;
+}
+
+/* Titles */
+.login-title {
+  color: #2f4f4f;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.login-subtitle {
+  color: #444;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #8fbc8f;
+  border-radius: 6px;
+  box-sizing: border-box;
+  background-color: #fffaf0;
+  color: #2f4f4f;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+/* Forgot password link */
+.forgot-password {
+  margin-top: 8px;
+  text-align: right;
+}
+
+.forgot-password a {
+  color: #b22222;
+  font-weight: 400;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.login-btn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color: #667eea;
+  border: none;
+  font-size: 15px;
+}
+
+.login-btn:hover {
+  background-color: #556cd6;
+}
+
+/* Sign up link */
+.signup-link {
+  margin-top: 14px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup-link span {
+  color: #333;
+}
+
+.signup-link a {
+  color: #667eea;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}

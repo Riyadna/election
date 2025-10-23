@@ -1,0 +1,115 @@
+.select-country {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-image: url('../assert/vote.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.search-wrapper {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 60px;
+  margin-left: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid white;
+  border-radius: 80px;
+  padding: 10px 20px;
+  width: 500px;
+  transition: background 0.3s;
+}
+
+.search-box:hover {
+  background-color: rgba(248, 243, 243, 0.2);
+}
+
+.search-icon {
+  color: white;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  color: white;
+}
+
+input.search-input::placeholder {
+  color: white;
+  opacity: 0.7;
+}
+
+.vl {
+  border: 1px solid rgb(255, 255, 255);
+  height: 58px;
+  position: absolute;
+  left: 80%;
+  top: 0;
+}
+
+.arrow-button {
+  background: #667eea;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding: 8px;
+  transition: background 0.3s;
+}
+
+.arrow-button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.dropdown {
+  position: absolute;
+  top: 60px;
+  background-color: rgba(68, 67, 67, 0.8);
+  border-radius: 8px;
+  padding: 3px;
+  width: 80%;
+  z-index: 3;
+  margin-top: 10px;
+  margin-bottom: -20px;
+}
+
+.dropdown-item {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: white;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
